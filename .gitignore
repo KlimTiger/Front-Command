@@ -19,4 +19,6 @@ export_credentials.cfg
 data_*/
 mono_crash.*.json
 node_modules
+front-command/node_modules
+dist
 >>>>>>> 16ce867f001f805422ffd2ec1677ce793bda7d1a
